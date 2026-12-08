@@ -31,6 +31,7 @@ local colors = {
   Green = { fg = c.green },
   Blue = { fg = c.blue },
   Purple = { fg = c.purple },
+  Magenta = { fg = c.magenta },
 }
 hl.common = {
   Normal = { fg = c.fg, bg = cfg.transparent and c.none or c.bg },
@@ -48,7 +49,7 @@ hl.common = {
   CursorColumn = { bg = c.bg_p },
   CursorLine = { bg = c.bg_p },
   ColorColumn = { bg = c.bg_p },
-  CursorLineNr = { fg = c.purple_c, fmt = 'bold' },
+  CursorLineNr = { fg = c.magenta, fmt = 'bold' },
   FlashCursor = { bg = c.purple, fmt = 'reverse' },
   LineNr = { fg = c.fg_m },
   Conceal = { fg = c.sky_m, bg = c.bg_p },
@@ -65,8 +66,8 @@ hl.common = {
   WarningMsg = { fg = c.yellow, fmt = 'bold' },
   MoreMsg = { fg = c.blue, fmt = 'bold' },
   MsgArea = { fg = c.fg_p, bg = c.bg },
-  CurSearch = { fg = c.bg_m, bg = c.purple_c },
-  IncSearch = { fg = c.bg_m, bg = c.purple_c },
+  CurSearch = { fg = c.bg_m, bg = c.magenta },
+  IncSearch = { fg = c.bg_m, bg = c.magenta },
   Search = { fg = c.bg_m, bg = c.green },
   Substitute = { fg = c.bg, bg = c.green },
   MatchParen = { fmt = 'reverse,nocombine,italic' },
@@ -181,7 +182,7 @@ if vim.api.nvim_call_function('has', { 'nvim-0.8' }) == 1 then
     ['@markup.link.url'] = { fg = c.red, fmt = 'underline' },
     ['@markup.list'] = colors.Red,
     ['@markup.math'] = colors.Fg,
-    ['@markup.quote'] = c.purple_c,
+    ['@markup.quote'] = c.magenta,
     ['@markup.raw'] = colors.Green,
     ['@markup.strike'] = { fg = c.fg_m, fmt = 'strikethrough' },
     ['@markup.strong'] = { fg = c.fg, fmt = 'bold' },
@@ -215,13 +216,13 @@ if vim.api.nvim_call_function('has', { 'nvim-0.8' }) == 1 then
     ['@markup.heading.1.markdown'] = { fg = c.orange, fmt = 'bold' },
     ['@markup.heading.2.markdown'] = { fg = c.yellow, fmt = 'bold' },
     ['@markup.heading.3.markdown'] = { fg = c.red, fmt = 'bold' },
-    ['@markup.heading.4.markdown'] = { fg = c.purple_c, fmt = 'bold' },
+    ['@markup.heading.4.markdown'] = { fg = c.magenta, fmt = 'bold' },
     ['@markup.heading.5.markdown'] = { fg = c.purple, fmt = 'bold' },
     ['@markup.heading.6.markdown'] = { fg = c.blue, fmt = 'bold' },
     ['@markup.heading.1.marker.markdown'] = { fg = c.orange, fmt = 'bold' },
     ['@markup.heading.2.marker.markdown'] = { fg = c.yellow, fmt = 'bold' },
     ['@markup.heading.3.marker.markdown'] = { fg = c.red, fmt = 'bold' },
-    ['@markup.heading.4.marker.markdown'] = { fg = c.purple_c, fmt = 'bold' },
+    ['@markup.heading.4.marker.markdown'] = { fg = c.magenta, fmt = 'bold' },
     ['@markup.heading.5.marker.markdown'] = { fg = c.purple, fmt = 'bold' },
     ['@markup.heading.6.marker.markdown'] = { fg = c.blue, fmt = 'bold' },
 
@@ -346,10 +347,10 @@ else
   }
 end
 
-local diagnostics_error_color = cfg.diagnostics.darker and c.red_c or c.red
-local diagnostics_hint_color = cfg.diagnostics.darker and c.purple_c or c.purple
-local diagnostics_warn_color = cfg.diagnostics.darker and c.yellow_c or c.yellow
-local diagnostics_info_color = cfg.diagnostics.darker and c.cyan_c or c.cyan
+local diagnostics_error_color = cfg.diagnostics.darker and c.red or c.red
+local diagnostics_hint_color = cfg.diagnostics.darker and c.magenta or c.purple
+local diagnostics_warn_color = cfg.diagnostics.darker and c.yellow or c.yellow
+local diagnostics_info_color = cfg.diagnostics.darker and c.cyan or c.cyan
 hl.plugins.lsp = {
   LspCxxHlGroupEnumConstant = colors.Orange,
   LspCxxHlGroupMemberVariable = colors.Orange,
@@ -412,11 +413,11 @@ hl.plugins.ale = {
 }
 
 hl.plugins.bufferline = {
-  BufferLineFill = {bg = c.bg_p},
+  BufferLineFill = { bg = c.bg_p },
   BufferLineModified = { fg = c.orange, bg = c.bg_m },
   BufferLineModifiedVisible = { fg = c.orange, bg = c.bg_m },
   BufferLineModifiedSelected = { fg = c.orange, bg = c.bg },
-  BufferLineIndicatorSelected = { fg = c.purple_c, bg = c.bg },
+  BufferLineIndicatorSelected = { fg = c.magenta, bg = c.bg },
 }
 
 hl.plugins.barbar = {
@@ -566,7 +567,7 @@ hl.plugins.nvim_tree = {
   NvimTreeGitDeletedIcon = colors.Red,
   NvimTreeSpecialFile = { fg = c.yellow, fmt = 'underline' },
   NvimTreeIndentMarker = colors.Fg,
-  NvimTreeImageFile = { fg = c.purple_c },
+  NvimTreeImageFile = { fg = c.magenta },
   NvimTreeSymlink = colors.Purple,
   NvimTreeSymlinkFolderName = colors.Purple,
   NvimTreeFolderName = colors.Blue,
@@ -577,7 +578,7 @@ hl.plugins.telescope = {
   TelescopePromptBorder = colors.Cyan,
   TelescopeResultsBorder = colors.Cyan,
   TelescopePreviewBorder = colors.Cyan,
-  TelescopeMatching = { fg = c.purple_c, fmt = 'bold' },
+  TelescopeMatching = { fg = c.magenta, fmt = 'bold' },
   TelescopePromptPrefix = colors.Green,
   TelescopeSelection = { bg = c.bg_m },
   TelescopeSelectionCaret = colors.Yellow,
@@ -596,34 +597,34 @@ hl.plugins.snacks = {
   SnacksPicker = hl.common.Normal,
   SnacksPickerBorder = colors.cyan,
   SnacksPickerTitle = colors.red,
-  SnacksInputPrompt = {fg = c.blue},
-  SnacksPickerInputTitle = {fg = c.blue},
-  SnacksPickerBoxTitle = {fg = c.blue},
-  SnacksPickerListTitle = {fg = c.blue},
-  SnacksPickerPreviewTitle = {fg = c.blue},
-  SnacksPickerBoxFooter = {fg = c.blue},
-  SnacksPickerListFooter = {fg = c.blue},
-  SnacksPickerInputFooter = {fg = c.blue},
-  SnacksPickerPreviewFooter = {fg = c.blue},
-  SnacksPickerMatch = { fg = c.purple_c, fmt = 'bold' },
-  SnacksPickerPathHidden = {fg = c.sky_m},
-  SnacksPickerPathIgnored = {fg = c.sky_m},
-  SnacksPickerDirectory = {fg = c.cyan},
-  SnacksPickerGitStatusIgnored = {fg = c.sky_m},
-  SnacksPickerGitStatusModified = {fg = c.orange},
-  SnacksPickerGitStatusChanged = {fg = c.orange},
-  SnacksPickerGitStatusAdded = {fg = c.green},
-  SnacksPickerGitStatusDeleted = {fg = c.red},
-  SnacksPickerGitStatusRenamed = {fg = c.yellow},
-  SnacksPickerGitStatusStaged = {fg = c.yellow},
-  SnacksPickerGitStatusUnmerged = {fg = c.orange},
-  SnacksPickerSearch = {fg = c.purple_c},
+  SnacksInputPrompt = { fg = c.blue },
+  SnacksPickerInputTitle = { fg = c.blue },
+  SnacksPickerBoxTitle = { fg = c.blue },
+  SnacksPickerListTitle = { fg = c.blue },
+  SnacksPickerPreviewTitle = { fg = c.blue },
+  SnacksPickerBoxFooter = { fg = c.blue },
+  SnacksPickerListFooter = { fg = c.blue },
+  SnacksPickerInputFooter = { fg = c.blue },
+  SnacksPickerPreviewFooter = { fg = c.blue },
+  SnacksPickerMatch = { fg = c.magenta, fmt = 'bold' },
+  SnacksPickerPathHidden = { fg = c.sky_m },
+  SnacksPickerPathIgnored = { fg = c.sky_m },
+  SnacksPickerDirectory = { fg = c.cyan },
+  SnacksPickerGitStatusIgnored = { fg = c.sky_m },
+  SnacksPickerGitStatusModified = { fg = c.orange },
+  SnacksPickerGitStatusChanged = { fg = c.orange },
+  SnacksPickerGitStatusAdded = { fg = c.green },
+  SnacksPickerGitStatusDeleted = { fg = c.red },
+  SnacksPickerGitStatusRenamed = { fg = c.yellow },
+  SnacksPickerGitStatusStaged = { fg = c.yellow },
+  SnacksPickerGitStatusUnmerged = { fg = c.orange },
+  SnacksPickerSearch = { fg = c.magenta },
   -- SnacksPickerWin = {fg = c.orange},
   -- SnacksPickerWinCurrent = {fg = c.orange},
 
   -- indent
-  SnacksIndentScope = {fg = c.purple_c},
-  SnacksIndentChunk = {fg = c.purple_c},
+  SnacksIndentScope = { fg = c.magenta },
+  SnacksIndentChunk = { fg = c.magenta },
   SnacksIndent1 = colors.Purple,
   SnacksIndent2 = colors.Blue,
   SnacksIndent3 = colors.Cyan,
@@ -636,7 +637,7 @@ hl.plugins.dashboard = {
   DashboardShortCut = colors.Blue,
   DashboardHeader = colors.Yellow,
   DashboardCenter = colors.Cyan,
-  DashboardFooter = { fg = c.red_c, fmt = 'italic' },
+  DashboardFooter = { fg = c.red, fmt = 'italic' },
 }
 
 hl.plugins.outline = {
@@ -745,7 +746,7 @@ hl.plugins.mini = {
   MiniHipatternsNote = { fg = c.bg, bg = c.cyan, fmt = 'bold' },
   MiniHipatternsTodo = { fg = c.bg, bg = c.purple, fmt = 'bold' },
 
-  MiniIconsAzure = { fg = c.cyan_c },
+  MiniIconsAzure = { fg = c.cyan },
   MiniIconsBlue = { fg = c.blue },
   MiniIconsCyan = { fg = c.cyan },
   MiniIconsGreen = { fg = c.green },
@@ -791,7 +792,7 @@ hl.plugins.mini = {
   MiniPickPrompt = hl.plugins.lsp.DiagnosticInfo,
 
   MiniStarterCurrent = { fmt = 'nocombine' },
-  MiniStarterFooter = { fg = c.red_c, fmt = 'italic' },
+  MiniStarterFooter = { fg = c.red, fmt = 'italic' },
   MiniStarterHeader = colors.Yellow,
   MiniStarterInactive = { fg = c.sky_m, fmt = cfg.code_style.comments },
   MiniStarterItem = { fg = c.fg, bg = cfg.transparent and c.none or c.bg },
@@ -830,8 +831,8 @@ hl.plugins.mini = {
 }
 
 hl.plugins.noice = {
-  NoiceCmdlinePopupBorderSearch = { bg = c.none, fg = c.purple_c },
-  NoiceCmdlineIconSearch = { bg = c.bg, fg = c.purple_c },
+  NoiceCmdlinePopupBorderSearch = { bg = c.none, fg = c.magenta },
+  NoiceCmdlineIconSearch = { bg = c.bg, fg = c.magenta },
   NoiceCmdlinePopup = { bg = c.bg, fg = c.fg, bold = true },
   NoiceCmdlinePopupBorder = { bg = c.none, fg = c.yellow },
   NoiceCmdlineIcon = { bg = c.bg, fg = c.yellow },
@@ -869,7 +870,7 @@ hl.plugins.render_markdown = {
   RenderMarkdownH1Bg = { fg = c.none, bg = util.lighten(c.orange, 0.25, c.bg) },
   RenderMarkdownH2Bg = { fg = c.none, bg = util.lighten(c.yellow, 0.25, c.bg) },
   RenderMarkdownH3Bg = { fg = c.none, bg = util.lighten(c.red, 0.25, c.bg) },
-  RenderMarkdownH4Bg = { fg = c.none, bg = util.lighten(c.purple_c, 0.25, c.bg) },
+  RenderMarkdownH4Bg = { fg = c.none, bg = util.lighten(c.magenta, 0.25, c.bg) },
   RenderMarkdownH5Bg = { fg = c.none, bg = util.lighten(c.purple, 0.25, c.bg) },
   RenderMarkdownH6Bg = { fg = c.none, bg = util.lighten(c.blue, 0.25, c.bg) },
 }
@@ -903,7 +904,7 @@ hl.langs.markdown = {
   markdownH1 = { fg = c.orange, fmt = 'bold' },
   markdownH2 = { fg = c.yellow, fmt = 'bold' },
   markdownH3 = { fg = c.red, fmt = 'bold' },
-  markdownH4 = { fg = c.purple_c, fmt = 'bold' },
+  markdownH4 = { fg = c.magenta, fmt = 'bold' },
   markdownH5 = { fg = c.purple, fmt = 'bold' },
   markdownH6 = { fg = c.blue, fmt = 'bold' },
   markdownHeadingDelimiter = colors.Grey,
