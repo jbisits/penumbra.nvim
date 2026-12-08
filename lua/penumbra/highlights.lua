@@ -413,9 +413,9 @@ hl.plugins.ale = {
 }
 
 hl.plugins.bufferline = {
-  BufferLineFill = { bg = c.bg_p },
-  BufferLineModified = { fg = c.orange, bg = c.bg_m },
-  BufferLineModifiedVisible = { fg = c.orange, bg = c.bg_m },
+  BufferLineFill = { bg = c.bg_m },
+  BufferLineModified = { fg = c.orange, bg = c.bg_p },
+  BufferLineModifiedVisible = { fg = c.orange, bg = c.bg_p },
   BufferLineModifiedSelected = { fg = c.orange, bg = c.bg },
   BufferLineIndicatorSelected = { fg = c.magenta, bg = c.bg },
 }
