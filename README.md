@@ -6,12 +6,14 @@ I am aim to support as many plugins as possible but for now it is mainly populat
 
 ## Screenshots
 
-| Balanced light | Balanced dark |
-|:---:|:---:|
-|![](screenshots/balanced_light.png)|![](screenshots/balanced_dark.png)|
-| **Contrast light** | **Contrast dark** |
-|![](screenshots/contrast_light.png)|![](screenshots/contrast_dark.png)|
-| **More contrast light** | **More contrast dark** |
-|![](screenshots/more_contrast_light.png)|![](screenshots/more_contrast_dark.png)|
+| Balanced light |
+|:---:|
+|![](screenshots/balanced_light.png)|
+| **Balanced dark** |
+|![](screenshots/balanced_dark.png)|
+|**Contrast+ dark** |
+|![](screenshots/contrast_plus_dark.png)|
+| **Contrast++ dark** |
+|![](screenshots/contrast_plus_plus_dark.png)|
 
 

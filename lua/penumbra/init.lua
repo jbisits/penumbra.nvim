@@ -1,12 +1,10 @@
 local M = {}
 
 M.styles_list = {
-  'balanced_dark',
-  'contrast_dark',
-  'more_contrast_dark',
-  'balanced_light',
-  'contrast_light',
-  'more_contrast_light',
+  'dark_balanced',
+  'dark_contrast_plus',
+  'dark_contrast_plus_plus',
+  'light_balanced',
 }
 
 ---Change penumbra option (vim.g.penumbra_config.option)
@@ -108,7 +106,12 @@ function M.setup(opts)
     end
   end
   if vim.g.penumbra_config.toggle_style_key then
-    vim.api.nvim_set_keymap('n', vim.g.penumbra_config.toggle_style_key, '<cmd>lua require("penumbra").toggle()<cr>', { noremap = true, silent = true })
+    vim.api.nvim_set_keymap(
+      'n',
+      vim.g.penumbra_config.toggle_style_key,
+      '<cmd>lua require("penumbra").toggle()<cr>',
+      { noremap = true, silent = true }
+    )
   end
 end
 

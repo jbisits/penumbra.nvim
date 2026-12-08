@@ -6,9 +6,9 @@ local function select_colors()
   if vim.g.penumbra_config.style then
     selected = vim.tbl_extend('force', selected, colors[vim.g.penumbra_config.style])
   elseif vim.o.background == 'light' then
-    selected = vim.tbl_extend('force', selected, colors[vim.g.penumbra_config.flavor .. '_light'])
+    selected = vim.tbl_extend('force', selected, colors['light_' .. vim.g.penumbra_config.flavor])
   elseif vim.o.background == 'dark' then
-    selected = vim.tbl_extend('force', selected, colors[vim.g.penumbra_config.flavor .. '_dark'])
+    selected = vim.tbl_extend('force', selected, colors['dark_' .. vim.g.penumbra_config.flavor])
   end
 
   selected = vim.tbl_extend('force', selected, vim.g.penumbra_config.colors)
