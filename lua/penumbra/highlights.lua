@@ -594,7 +594,7 @@ hl.plugins.snacks = {
   SnacksDashboardKey = colors.blue,
 
   -- Picker
-  SnacksPicker = c.bg,
+  SnacksPicker = hl.common.Normal,
   SnacksPickerBorder = colors.cyan,
   SnacksPickerTitle = colors.red,
   SnacksInputPrompt = { fg = c.blue },
