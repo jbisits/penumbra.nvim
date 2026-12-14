@@ -844,6 +844,7 @@ hl.plugins.noice = {
 }
 
 hl.plugins.notify = {
+  NotifyBackground = { bg = c.bg_p },
   NotifyERRORBorder = { bg = c.bg_p, fg = c.red },
   NotifyWARNBorder = { bg = c.bg_p, fg = c.orange },
   NotifyINFOBorder = { bg = c.bg_p, fg = c.blue },
