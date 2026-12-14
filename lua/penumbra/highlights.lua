@@ -865,6 +865,7 @@ hl.plugins.notify = {
   NotifyINFOBody = { bg = c.bg_p, fg = c.fg },
   NotifyDEBUGBody = { bg = c.bg_p, fg = c.fg },
   NotifyTRACEBody = { bg = c.bg_p, fg = c.fg },
+  NotifyLogTitle = { bg = c.bg_p },
 }
 
 hl.plugins.render_markdown = {
