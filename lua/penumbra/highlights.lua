@@ -848,7 +848,7 @@ hl.plugins.notify = {
   NotifyERRORBorder = { bg = c.bg_p, fg = c.red },
   NotifyWARNBorder = { bg = c.bg_p, fg = c.orange },
   NotifyINFOBorder = { bg = c.bg_p, fg = c.blue },
-  NotifyDEBUGBorder = { bg = c.bg_, fg = c.purple },
+  NotifyDEBUGorder = { bg = c.bg_, fg = c.purple },
   NotifyTRACEBorder = { bg = c.bg_p, fg = c.purple },
   NotifyERRORIcon = { bg = c.bg_p, fg = c.red },
   NotifyWARNIcon = { bg = c.bg_p, fg = c.orange },
@@ -865,8 +865,8 @@ hl.plugins.notify = {
   NotifyINFOBody = { bg = c.bg_p, fg = c.fg },
   NotifyDEBUGBody = { bg = c.bg_p, fg = c.fg },
   NotifyTRACEBody = { bg = c.bg_p, fg = c.fg },
-  NotifyLogTitle = { bg = c.bg_p },
-  NotifyLogTime = { bg = c.bg_p },
+  NotifyLogTitle = { bg = c.bg_p, fg = c.fg },
+  NotifyLogTime = { bg = c.bg_p, fg = c.fg },
 }
 
 hl.plugins.render_markdown = {
