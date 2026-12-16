@@ -21,13 +21,6 @@ return {
     blue = '#0081B4',
     purple = '#7176AE',
     magenta = '#9C67A1',
-    -- tinted bg colors, these use v1 penumrba six colour option
-    bg_red = '#CB7459',
-    bg_yellow = '#A38F2D',
-    bg_green = '#46A473',
-    bg_cyan = '#00A0BE',
-    bg_blue = '#7E87D6',
-    bg_magenta = '#BD72A8',
   },
   dark_contrast_plus = {
     sun_p = '#FFF6E9', -- sun+
@@ -51,13 +44,6 @@ return {
     blue = '#008FC6',
     purple = '#7D82C0',
     magenta = '#AC72B2',
-    -- tinted bg colors, these use v1 penumrba six colour option
-    bg_red = '#E18163',
-    bg_yellow = '#B49E33',
-    bg_green = '#4EB67F',
-    bg_cyan = '#00B0D2',
-    bg_blue = '#8C96Ec',
-    bg_magenta = '#D07EBA',
   },
   dark_contrast_plus_plus = {
     sun_p = '#FFF6E9', -- sun+
@@ -81,13 +67,6 @@ return {
     blue = '#009EDB',
     purple = '#8A90D4',
     magenta = '#BE7FC4',
-    -- tinted bg colors, these use v1 penumrba six colour option
-    bg_red = '#F48E74',
-    bg_yellow = '#C7AD40',
-    bg_green = '#61C68A',
-    bg_cyan = '#1AC2E1',
-    bg_blue = '#97A6FF',
-    bg_magenta = '#E18DCE',
   },
   light_balanced = {
     bg_p = '#FFF6E9', -- sun+
@@ -105,7 +84,7 @@ return {
     shade_p = '#383A3D', -- shade+
     shade = '#2C2E31', -- shade
     shade_m = '#202225', -- shaade-
-    -- This is the eight colour scheme
+    -- Eight colour scheme
     red = '#BB626B',
     orange = '#B4763E',
     yellow = '#958A1C',
@@ -113,13 +92,6 @@ return {
     cyan = '#008A87',
     blue = '#0082B5',
     purple = '#7177B0',
-    magenta = '#9D68A2', -- contrast 8 purple
-    -- tinted bg colors, these use v1 penumrba six colour option
-    bg_red = '#CB7459',
-    bg_yellow = '#A38F2D',
-    bg_green = '#46A473',
-    bg_cyan = '#00A0BE',
-    bg_blue = '#7E87D6',
-    bg_magenta = '#BD72A8',
+    magenta = '#9D68A2',
   },
 }
